@@ -1,35 +1,36 @@
 {
-    "name": "sunnysideup/video-embed-extras",
-    "type": "silverstripe-vendormodule",
-    "description": "Allow Fullscreen TinyMCE video embed, lazy loading and other features",
-    "keywords": [
-        "Silverstripe-CMS",
-        "CMS",
-        "Silverstripe",
-        "vimeo",
-        "video",
-        "youtube",
-        "fullscreen",
-        "full screen",
-        "lazy loading",
-        "speed",
-        "short codes",
-        "TinyMCE"
-    ],
-    "license": "BSD-3-Clause",
-    "authors": [
-        {
-            "name": "Nicolaas Francken",
-            "email": "modules@sunnysideup.co.nz",
-            "role": "lead developer"
-        }
-    ],
-    "require": {
-        "silverstripe/recipe-core": "^6.0"
-    },
-    "autoload": {
-        "psr-4": {
-            "Sunnysideup\\VideoEmbedExtras\\": "src/"
-        }
+  "name": "sunnysideup/video-embed-extras",
+  "type": "silverstripe-vendormodule",
+  "description": "Allow Fullscreen TinyMCE video embed, lazy loading and other features",
+  "keywords": [
+    "Silverstripe-CMS",
+    "CMS",
+    "Silverstripe",
+    "vimeo",
+    "video",
+    "youtube",
+    "fullscreen",
+    "full screen",
+    "lazy loading",
+    "speed",
+    "short codes",
+    "TinyMCE"
+  ],
+  "license": "BSD-3-Clause",
+  "authors": [
+    {
+      "name": "Nicolaas Francken",
+      "email": "modules@sunnysideup.co.nz",
+      "role": "lead developer"
     }
+  ],
+  "require": {
+    "silverstripe/recipe-core": "^6.0",
+    "silverstripe/framework": "^6.3.10"
+  },
+  "autoload": {
+    "psr-4": {
+      "Sunnysideup\\VideoEmbedExtras\\": "src/"
+    }
+  }
 }
